@@ -1,0 +1,1 @@
+select * from gcepro02 where dep =2;
